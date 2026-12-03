@@ -64,6 +64,7 @@ make_link() {
 MAPPINGS=(
   "ai-post/archived|ai-post/archived"
   "reply-email/archived|reply-email/archived"
+  "reply-email/ongoing|reply-email/ongoing"
   "manuscript-review/archived|manuscript-review/archived"
   "manuscript-review/ongoing|manuscript-review/ongoing"
   "literature-review/ongoing|literature-review/ongoing"
