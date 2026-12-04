@@ -1,13 +1,6 @@
 {
-  "permissions": {
-    "allow": [
-      "Bash(python scripts/*.py:*)",
-      "Bash(git status:*)",
-      "Bash(git log:*)",
-      "Bash(git diff:*)"
-    ]
-  },
   "enabledPlugins": {
+    "cc-academia@cc-market": true,
     "sharp-review@cc-market": false
   }
 }
