@@ -1,7 +1,7 @@
 # cc-slides — slide-deck task data
 
 The template-faithful deck tooling ships in the public **cc-academia** plugin
-(`academia-slides`, skill `slides`). This workspace does not assume where the plugin
+(`academia slides`, skill `slides`). This workspace does not assume where the plugin
 is installed.
 
 What remains here is data and records:
@@ -20,7 +20,7 @@ What remains here is data and records:
 | Claude Code | Install `cc-academia`, then use the `slides` skill (`/cc-academia:slides`) |
 | Codex | Install `cc-academia`, then invoke the `slides` skill |
 
-The commands run as `uv run --project "<plugin-root>" academia-slides <command>`
+The commands run as `uv run --project "<plugin-root>" academia slides <command>`
 (`inspect`, `build`, `lint`, `preview`, `pdf`, `extract`, `reword`) and need the plugin's `slides`
 extra (preview and PDF also need PowerPoint and Ghostscript); the skill gives the exact steps. The skill locates the data root (`academia doctor` prints it) by
 walking up from wherever you are; `ACADEMIA_DATA_ROOT` overrides that if you

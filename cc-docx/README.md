@@ -1,7 +1,7 @@
 # cc-docx — Word task data
 
 The Word <-> Markdown tooling ships in the public **cc-academia** plugin
-(`academia-docx`, skill `docx`). This workspace does not assume where the plugin
+(`academia docx`, skill `docx`). This workspace does not assume where the plugin
 is installed.
 
 What remains here is data and records:
@@ -21,7 +21,7 @@ What remains here is data and records:
 | Claude Code | Install `cc-academia`, then use the `docx` skill (`/cc-academia:docx`) |
 | Codex | Install `cc-academia`, then invoke the `docx` skill |
 
-The commands run as `uv run --project "<plugin-root>" academia-docx <command>`
+The commands run as `uv run --project "<plugin-root>" academia docx <command>`
 (`extract`, `render`, `build`, `compare`, `pdf`) and need the plugin's `docx`
 extra; the skill gives the exact steps. The skill locates the data root (`academia doctor` prints it) by
 walking up from wherever you are; `ACADEMIA_DATA_ROOT` overrides that if you
