@@ -53,8 +53,8 @@ usernames without editing anything.
 | `literature-review/` | Systematic-review data for the public `cc-academia` plugin (`literature-review` skill in Codex, `/cc-academia:literature-review` in Claude Code) |
 | `reviewer-discovery/` | Confidential submission-to-reviewer matching data for the public `cc-academia` plugin (`reviewer-discovery` skill in Codex, `/cc-academia:reviewer-discovery` in Claude Code) |
 | `cc-lab/` | PTY + claude-tap experiment harness for observing Claude Code behavior (see `cc-lab/PLAN.md`) |
-| `cc-docx/` | Word ↔ Markdown round-trip harness — iterate in markdown, deliver .docx, PDF on demand (`$docx` / `/docx`) |
-| `cc-slides/` | Template-faithful PowerPoint decks — reuse template slides as patterns via `deck.toml`, build, lint, preview through PowerPoint (`$slides` / `/slides`) |
+| `cc-docx/` | Word task data for the `cc-academia` plugin (`docx` skill: Markdown round trip, tracked-change delivery, PDF on demand) |
+| `cc-slides/` | Slide-deck task data for the `cc-academia` plugin (`slides` skill: template patterns via `deck.toml`, build, lint, PowerPoint preview) |
 
 Codex may start either here or in a child project. Always read the target
 child's `AGENTS.md`; Claude Code reaches the same contract through that child's

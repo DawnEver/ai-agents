@@ -5,8 +5,8 @@ This repository contains independent agent projects. Before changing a child pro
 | Directory | Purpose |
 | --- | --- |
 | `ai-post/` | Multi-platform article generation, review, publishing, and archiving |
-| `cc-docx/` | Word ↔ Markdown round-trip and delivery tooling |
-| `cc-slides/` | Template-faithful PowerPoint decks: spec → build → lint → PowerPoint preview |
+| `cc-docx/` | Word task data (tool: `cc-academia` `docx` skill) |
+| `cc-slides/` | Slide-deck task data (tool: `cc-academia` `slides` skill) |
 | `cc-uon/` | UoN admin chores: expense claims, PGR supervision records |
 | `cc-lab/` | Claude Code PTY and trace experiment harness; not a Codex behavior harness |
 | `literature-review/` | Systematic literature-review pipeline |
